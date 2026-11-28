@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="about-intro" markdown="1">
 
-**I will be an incoming Ph.D. student at the <a class="school-link" href="https://umich.edu/"><img class="school-logo school-logo--umich" src="/KaiyiGuo7.github.io/images/schools/umich.png" alt="">University of Michigan</a> in <del>Fall 2026</del> Winter 2027.**
+**I will be an incoming Ph.D. student at the <del><a class="school-link" href="https://umich.edu/"><img class="school-logo school-logo--umich" src="/KaiyiGuo7.github.io/images/schools/umich.png" alt="">University of Michigan</a> in Winter 2027</del>?**
 
 I completed my Master's degree at the [School of Computer Science](https://www.cs.sjtu.edu.cn/) at <a class="school-link" href="https://www.sjtu.edu.cn/"><img class="school-logo" src="/KaiyiGuo7.github.io/images/schools/sjtu.svg" alt="">Shanghai Jiao Tong University</a> and my Bachelor's degree at the [School of Computer Science and Artificial Intelligence](https://www7.zzu.edu.cn/csai/) at <a class="school-link" href="https://english.zzu.edu.cn/"><img class="school-logo" src="/KaiyiGuo7.github.io/images/schools/zzu.svg" alt="">Zhengzhou University</a>. My research interests focus on **human-computer interaction**, **smart health**, and **wireless sensing**. By exploring diverse sensing modalities, hardware forms, and innovative machine learning methods, I aspire to create more convenient, unobtrusive, and personalized wearable systems tailored to specific groups of people.
 
