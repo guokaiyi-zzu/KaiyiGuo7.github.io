@@ -25,6 +25,10 @@ During my Master's studies, I was fortunate to be advised by [Prof. Dong Wang](h
 
 <table style="width: 100%; border-collapse: collapse; background-color: transparent; border: none; font-size: 16px;">
   <tr>
+    <td style="border: none;"><strong style="font-size: 18px;">Dec, 2026</strong></td>
+    <td style="border: none;">🎉 RespiraFrame and ActiFlow were conditionally accepted to CHI’27.</td>
+  </tr>
+  <tr>
     <td style="border: none;"><strong style="font-size: 18px;">Sep, 2026</strong></td>
     <td style="border: none;">🎉 Our paper, SleepVibe, was accepted to IMWUT/UbiComp’27.</td>
   </tr>

@@ -5,6 +5,10 @@ permalink: /publications/
 author_profile: true
 ---
 
+- **C9.** **<u>Kaiyi Guo</u>** *, Shufeng Yin *, Jiale Zhang, Yizhe Shen, Zuchen Li, Junyi Zhu, **RespiraFrame: On-Frame Respiratory Monitoring via Electrical Impedance Tomography and Bone-Conduction Acoustics**, In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI'27) (to appear).
+
+- **C8.** Jiale Zhang, Shufeng Yin, Lingxiao Yang, Amanda Xia, **<u>Kaiyi Guo</u>**, Yuyan Wu, Daniel Vena, Yiyue Luo, Pei Zhang, Junyi Zhu, **ActiFlow: Active Bed-Frame Vibration Sensing for Sleep Respiratory Airflow Monitoring**, In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI'27) (to appear).
+
 - **C7.** Jiale Zhang, Shufeng Yin, Lingxiao Yang, Jisu Yim, **<u>Kaiyi Guo</u>**, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu, **SleepVibe: Sleep Stage Monitoring Through Active Bed Frame Vibration**, In Proceedings of ACM Interact. Mob. Wearable Ubiquitous Technol (IMWUT)/UbiComp'27.
 
 - **C6.** ZhiChao Huang, Yingnian Guo, Chiyue Wang, Zhengte Cai, Xiongfeng Ying, Yu He, Yingjing Xiao, **<u>Kaiyi Guo</u>**, Qian Zhang, Zhanpeng Jin, Yang Gao, **EmbodiedRecall: A Ring-to-Glasses System for Preserving Valuable, Fleeting Moments in Daily Activities**, In Proceedings of ACM Interact. Mob. Wearable Ubiquitous Technol (IMWUT)/UbiComp'26.
