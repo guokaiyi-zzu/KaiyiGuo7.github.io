@@ -9,9 +9,9 @@ author_profile: true
 
 - **C8.** Jiale Zhang, Shufeng Yin, Lingxiao Yang, Amanda Xia, **<u>Kaiyi Guo</u>**, Yuyan Wu, Daniel Vena, Yiyue Luo, Pei Zhang, Junyi Zhu, **ActiFlow: Active Bed-Frame Vibration Sensing for Sleep Respiratory Airflow Monitoring**, In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI'27) (to appear).
 
-- **C7.** Jiale Zhang, Shufeng Yin, Lingxiao Yang, Jisu Yim, **<u>Kaiyi Guo</u>**, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu, **SleepVibe: Sleep Stage Monitoring Through Active Bed Frame Vibration**, In Proceedings of ACM Interact. Mob. Wearable Ubiquitous Technol (IMWUT)/UbiComp'27.
+- **C7.** Jiale Zhang, Shufeng Yin, Lingxiao Yang, Jisu Yim, **<u>Kaiyi Guo</u>**, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu, **SleepVibe: Sleep Stage Monitoring Through Active Bed Frame Vibration**, In Proceedings of ACM Interact. Mob. Wearable Ubiquitous Technol (IMWUT)/UbiComp'27. <span style="color: red;">[[pdf](https://dl.acm.org/doi/pdf/10.1145/3857933)]</span>
 
-- **C6.** ZhiChao Huang, Yingnian Guo, Chiyue Wang, Zhengte Cai, Xiongfeng Ying, Yu He, Yingjing Xiao, **<u>Kaiyi Guo</u>**, Qian Zhang, Zhanpeng Jin, Yang Gao, **EmbodiedRecall: A Ring-to-Glasses System for Preserving Valuable, Fleeting Moments in Daily Activities**, In Proceedings of ACM Interact. Mob. Wearable Ubiquitous Technol (IMWUT)/UbiComp'26.
+- **C6.** ZhiChao Huang, Yingnian Guo, Chiyue Wang, Zhengte Cai, Xiongfeng Ying, Yu He, Yingjing Xiao, **<u>Kaiyi Guo</u>**, Qian Zhang, Zhanpeng Jin, Yang Gao, **EmbodiedRecall: A Ring-to-Glasses System for Preserving Valuable, Fleeting Moments in Daily Activities**, In Proceedings of ACM Interact. Mob. Wearable Ubiquitous Technol (IMWUT)/UbiComp'26. <span style="color: red;">[[pdf](https://dl.acm.org/doi/pdf/10.1145/3831997)]</span>
 
 - **C5.** Cong Liu *, Ruihao Zheng *, Jvbin Ren, **<u>Kaiyi Guo</u>**, Qian Zhang, She Dong, Yuting Bai, Zhanpeng Jin, Yang Gao, **RageSense: Leveraging Acoustic Sensing and LLM-Based Intervention for Privacy-Preserving Emotion Regulation in Mobile Gaming**, In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI'26). <span style="color: red;">[[pdf](https://dl.acm.org/doi/full/10.1145/3772318.3791076)]</span>
 
